@@ -1,6 +1,6 @@
 cask "peony" do
-  version "0.4.2"
-  sha256 "64f4345822f1d64c2f3a7e8d6f40c635faa76c93654c1df4ad31f4493496448d"
+  version "0.5.0"
+  sha256 "bef01822cefa4ecd5f4ae5ee88d13f0d1b5caaaa8970af741b0fd20304852d52"
 
   url "https://github.com/PunGrumpy/peony/releases/download/%40peony/macos%40#{version}/Peony-#{version}.dmg"
   name "Peony"
